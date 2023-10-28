@@ -7,8 +7,8 @@
     "watch:sass": "node-sass sass/main.scss css/style.css -w",
     "prefix:css": "postcss --use autoprefixer -b 'last 5 versions' css/style.css -o css/style.css",
     "parcel": "parcel build index.html -d dist",
-    "build": "npm run prefix:css && npm run parcel",
-    "dev": "parcel index.html"
+    "build": "node init && npm run prefix:css && npm run parcel",
+    "dev": "node init && parcel index.html"
   },
   "author": "Manoranjan",
   "license": "ISC",
